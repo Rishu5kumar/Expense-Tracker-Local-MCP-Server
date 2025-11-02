@@ -1,0 +1,11 @@
+[project]
+name = "expense-tracker-local-mcp-server"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "fastmcp>=2.13.0.2",
+    "numpy>=2.3.4",
+    "scikit-learn>=1.7.2",
+]

@@ -1,0 +1,51 @@
+{
+  "salary": [
+    "monthly_salary",
+    "bonus",
+    "overtime",
+    "commission",
+    "allowances",
+    "incentives",
+    "arrears",
+    "other"
+  ],
+  "business": [
+    "sales_revenue",
+    "client_payment",
+    "freelance_project",
+    "consulting",
+    "royalty_income",
+    "affiliate_income",
+    "other"
+  ],
+  "investments": [
+    "stock_dividend",
+    "mutual_fund_return",
+    "interest_income",
+    "crypto_profit",
+    "real_estate_rent",
+    "capital_gain",
+    "other"
+  ],
+  "refunds": [
+    "tax_refund",
+    "bill_refund",
+    "product_return",
+    "wallet_refund",
+    "other"
+  ],
+  "gifts_and_rewards": [
+    "gift_received",
+    "lottery",
+    "cashback",
+    "reward_points",
+    "donation_received",
+    "other"
+  ],
+  "miscellaneous": [
+    "found_money",
+    "reimbursement",
+    "other_sources",
+    "unknown_source"
+  ]
+}
